@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-11-28T10:13:29+00:00",
+ "syncedAt": "2026-11-28T18:51:17+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 1
+  "lookedUp": 0
  },
  "games": [
   {
@@ -478,7 +478,7 @@
    "sessions": 32,
    "firstPlayed": "2017-01-30",
    "lastPlayed": "2018-06-04",
-   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03214_00/3/i_cd00abb73fe3462759baa4e79ed52d7f4c7f4940ef53c2e1f3a74adb66af71c7/i/icon0_01.png",
+   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03214_00/3/i_cd00abb73fe3462759baa4e79ed52d7f4c7f4940ef53c2e1f3a74adb66af71c7/i/icon0.png",
    "trophyLists": [
     "NPWR09685_00"
    ],
@@ -2064,7 +2064,7 @@
    "sessions": 11,
    "firstPlayed": "2017-01-15",
    "lastPlayed": "2017-05-02",
-   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00168_00/5/i_2637b7a92d8b09615c9b919a27546c7a1b52102ceaee6a0354fc6f5f671b4aec/i/icon0_01.png",
+   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00168_00/5/i_2637b7a92d8b09615c9b919a27546c7a1b52102ceaee6a0354fc6f5f671b4aec/i/icon0.png",
    "trophyLists": [
     "NPWR05335_00"
    ],
@@ -2702,7 +2702,7 @@
    "sessions": 5,
    "firstPlayed": "2019-05-05",
    "lastPlayed": "2019-08-04",
-   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00633_00/5/i_972f4d4cac23c4d5f584b2b527941d53a8c9df80935c3e564622013c3e989135/i/icon0_01.png",
+   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00633_00/5/i_972f4d4cac23c4d5f584b2b527941d53a8c9df80935c3e564622013c3e989135/i/icon0.png",
    "trophyLists": [
     "NPWR06693_00"
    ],
@@ -3066,7 +3066,7 @@
    "sessions": 2,
    "firstPlayed": "2015-12-01",
    "lastPlayed": "2015-12-08",
-   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00634_00/3/i_bd22c9c5ff495c10c426c43b96fdbaf5766a8c7cf9cb11996283ced3402d9292/i/icon0_01.png",
+   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00634_00/3/i_bd22c9c5ff495c10c426c43b96fdbaf5766a8c7cf9cb11996283ced3402d9292/i/icon0_04.png",
    "trophyLists": [
     "NPWR07317_00"
    ],
