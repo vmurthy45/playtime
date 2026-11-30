@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-11-30T01:53:57+00:00",
+ "syncedAt": "2026-11-30T11:27:33+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -81,7 +81,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-11-30",
-   "recentHours": 10.72,
+   "recentHours": 9.93,
    "devices": {
     "mac": 61.35,
     "linux": 120.283,
@@ -778,6 +778,28 @@
     "total": 48
    },
    "achievementsChecked": true
+  },
+  {
+   "id": "steam_3285880",
+   "appid": 3285880,
+   "title": "MONOMOON",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 6.583,
+   "sessions": null,
+   "firstPlayed": "2026-11-30",
+   "lastPlayed": "2026-11-30",
+   "recentHours": 6.58,
+   "devices": {
+    "linux": 6.583,
+    "deck": 6.583
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 0,
+    "total": 15
+   }
   },
   {
    "id": "steam_397460",
@@ -1599,28 +1621,6 @@
     "total": 94
    },
    "achievementsChecked": true
-  },
-  {
-   "id": "steam_3285880",
-   "appid": 3285880,
-   "title": "MONOMOON",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 2.467,
-   "sessions": null,
-   "firstPlayed": "2026-11-30",
-   "lastPlayed": "2026-11-30",
-   "recentHours": 2.47,
-   "devices": {
-    "linux": 2.467,
-    "deck": 2.467
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
-   "achievementsChecked": true,
-   "achievements": {
-    "earned": 0,
-    "total": 15
-   }
   },
   {
    "id": "steam_341800",
