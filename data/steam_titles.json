@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-01T04:37:02+00:00",
+ "syncedAt": "2026-12-01T23:42:20+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -81,7 +81,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-11-30",
-   "recentHours": 9.93,
+   "recentHours": 8.6,
    "devices": {
     "mac": 61.35,
     "linux": 120.283,
@@ -554,14 +554,14 @@
    "title": "MONOMOON",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 10.417,
+   "hours": 10.517,
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-01",
-   "recentHours": 10.42,
+   "recentHours": 10.52,
    "devices": {
-    "linux": 10.417,
-    "deck": 10.417
+    "linux": 10.517,
+    "deck": 10.517
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
    "achievementsChecked": true,
