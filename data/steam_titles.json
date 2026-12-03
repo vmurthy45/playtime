@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-01T23:42:20+00:00",
+ "syncedAt": "2026-12-03T00:18:04+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -429,6 +429,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_3285880",
+   "appid": 3285880,
+   "title": "MONOMOON",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 12.55,
+   "sessions": null,
+   "firstPlayed": "2026-11-30",
+   "lastPlayed": "2026-12-02",
+   "recentHours": 12.55,
+   "devices": {
+    "linux": 12.55,
+    "deck": 12.55
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 2,
+    "total": 15
+   }
+  },
+  {
    "id": "steam_35140",
    "appid": 35140,
    "title": "Batman: Arkham Asylum GOTY Edition",
@@ -547,28 +569,6 @@
     "total": 143
    },
    "achievementsChecked": true
-  },
-  {
-   "id": "steam_3285880",
-   "appid": 3285880,
-   "title": "MONOMOON",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 10.517,
-   "sessions": null,
-   "firstPlayed": "2026-11-30",
-   "lastPlayed": "2026-12-01",
-   "recentHours": 10.52,
-   "devices": {
-    "linux": 10.517,
-    "deck": 10.517
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
-   "achievementsChecked": true,
-   "achievements": {
-    "earned": 1,
-    "total": 15
-   }
   },
   {
    "id": "steam_2742830",
