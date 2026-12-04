@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-03T00:18:04+00:00",
+ "syncedAt": "2026-12-04T03:04:43+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -260,6 +260,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_3285880",
+   "appid": 3285880,
+   "title": "MONOMOON",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 17.45,
+   "sessions": null,
+   "firstPlayed": "2026-11-30",
+   "lastPlayed": "2026-12-04",
+   "recentHours": 17.45,
+   "devices": {
+    "linux": 17.45,
+    "deck": 17.45
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 5,
+    "total": 15
+   }
+  },
+  {
    "id": "steam_10190",
    "appid": 10190,
    "title": "Call of Duty: Modern Warfare 2 (2009) - Multiplayer",
@@ -427,28 +449,6 @@
    "devices": {},
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/8400/header.jpg",
    "achievementsChecked": true
-  },
-  {
-   "id": "steam_3285880",
-   "appid": 3285880,
-   "title": "MONOMOON",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 12.55,
-   "sessions": null,
-   "firstPlayed": "2026-11-30",
-   "lastPlayed": "2026-12-02",
-   "recentHours": 12.55,
-   "devices": {
-    "linux": 12.55,
-    "deck": 12.55
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
-   "achievementsChecked": true,
-   "achievements": {
-    "earned": 2,
-    "total": 15
-   }
   },
   {
    "id": "steam_35140",
