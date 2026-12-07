@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-07T01:50:23+00:00",
+ "syncedAt": "2026-12-07T11:23:22+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,15 +77,15 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 182.117,
+   "hours": 182.633,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-05",
-   "recentHours": 8.38,
+   "lastPlayed": "2026-12-07",
+   "recentHours": 8.75,
    "devices": {
     "mac": 61.833,
-    "linux": 120.283,
-    "deck": 120.25
+    "linux": 120.8,
+    "deck": 120.783
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
@@ -222,19 +222,19 @@
    "title": "MONOMOON",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 25.55,
+   "hours": 27.417,
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-07",
-   "recentHours": 25.55,
+   "recentHours": 27.42,
    "devices": {
-    "linux": 25.55,
-    "deck": 25.55
+    "linux": 27.417,
+    "deck": 27.417
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
    "achievementsChecked": true,
    "achievements": {
-    "earned": 14,
+    "earned": 15,
     "total": 15
    }
   },
