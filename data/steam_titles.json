@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-07T11:23:22+00:00",
+ "syncedAt": "2026-12-08T03:28:24+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -81,7 +81,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-07",
-   "recentHours": 8.75,
+   "recentHours": 7.45,
    "devices": {
     "mac": 61.833,
     "linux": 120.8,
@@ -232,11 +232,11 @@
     "deck": 27.417
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3285880/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 15,
     "total": 15
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_2008920",
