@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-09T02:30:05+00:00",
+ "syncedAt": "2026-12-09T18:50:13+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -58,7 +58,7 @@
    "sessions": 165,
    "firstPlayed": "2016-05-28",
    "lastPlayed": "2017-06-26",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2119/654f0b61e6ed9137704ba4679152d2749f676a62f6af1f42.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0623/5ae18e3158f6cc3adbb736c83064261136b95741fe70a4d8.png",
    "trophyLists": [
     "NPWR08516_00"
    ],
@@ -2340,7 +2340,7 @@
    "sessions": 6,
    "firstPlayed": "2016-05-06",
    "lastPlayed": "2016-05-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2119/654f0b61e6ed9137704ba4679152d2749f676a62f6af1f42.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0623/5ae18e3158f6cc3adbb736c83064261136b95741fe70a4d8.png",
    "trophyLists": [],
    "trophies": {
     "earned": 44,
@@ -4390,7 +4390,7 @@
    "sessions": 3,
    "firstPlayed": "2017-09-25",
    "lastPlayed": "2018-03-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
    "trophyLists": []
   },
   {
