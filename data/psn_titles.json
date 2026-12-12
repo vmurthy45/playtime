@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-12T05:22:49+00:00",
+ "syncedAt": "2026-12-12T12:17:10+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -58,7 +58,7 @@
    "sessions": 165,
    "firstPlayed": "2016-05-28",
    "lastPlayed": "2017-06-26",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2119/654f0b61e6ed9137704ba4679152d2749f676a62f6af1f42.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0623/5ae18e3158f6cc3adbb736c83064261136b95741fe70a4d8.png",
    "trophyLists": [
     "NPWR08516_00"
    ],
@@ -2340,7 +2340,7 @@
    "sessions": 6,
    "firstPlayed": "2016-05-06",
    "lastPlayed": "2016-05-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2119/654f0b61e6ed9137704ba4679152d2749f676a62f6af1f42.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0623/5ae18e3158f6cc3adbb736c83064261136b95741fe70a4d8.png",
    "trophyLists": [],
    "trophies": {
     "earned": 44,
@@ -3606,7 +3606,7 @@
    "sessions": 1,
    "firstPlayed": "2024-12-17",
    "lastPlayed": "2024-12-17",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1907/24cf4a281a9234c6f7648246bec9a2ceeec9dd6bbc4910b2.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1107/fe2a6951bfabac304f81728775e93d520da5f5eb8355d685.png",
    "trophyLists": [
     "NPWR44165_00"
    ],
@@ -4403,7 +4403,7 @@
    "sessions": 2,
    "firstPlayed": "2016-04-25",
    "lastPlayed": "2016-04-25",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2317/7284a54c94849b7e3df4ea80e169175e6ad97d64bdf1ae4c.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0916/2d499a76786ef3592173982b237dbb0621ccb968d76caa85.png",
    "trophyLists": []
   },
   {
@@ -4818,14 +4818,14 @@
   {
    "id": "psn_CUSA03985_00",
    "titleId": "CUSA03985_00",
-   "title": "BioShock: The Collection",
+   "title": "BioShock: Legacy Collection",
    "platform": "PlayStation",
    "console": "PS4",
    "hours": 0.236,
    "sessions": 1,
    "firstPlayed": "2019-09-13",
    "lastPlayed": "2019-09-13",
-   "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03985_00/5/i_c2d46f13eb8b06dab285522426cc37d3b336bf1b6059321edf81d68d6a4123c1/i/icon0.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/ff0808d717baf7c268a855b771201281190d9dfc3780807f.png",
    "trophyLists": []
   },
   {
