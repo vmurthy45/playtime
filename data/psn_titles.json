@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-10T08:48:44+00:00",
+ "syncedAt": "2026-12-12T05:22:49+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -211,7 +211,7 @@
   {
    "id": "psn_CUSA09303_00",
    "titleId": "CUSA09303_00",
-   "title": "Assassin's Creed\u00ae Odyssey",
+   "title": "Assassin's Creed Odyssey",
    "platform": "PlayStation",
    "console": "PS4",
    "hours": 82.173,
@@ -2682,7 +2682,7 @@
    "sessions": 2,
    "firstPlayed": "2024-09-26",
    "lastPlayed": "2024-10-06",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0517/6d1f643eec5087e543287e54a123277ec3bcda956d5d5158.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0421/44861d72ae104908b0531c2c8bf790c12f4859c7aef3bac1.png",
    "trophyLists": [
     "NPWR20652_00"
    ],
@@ -4725,14 +4725,14 @@
   {
    "id": "psn_CUSA03986_00",
    "titleId": "CUSA03986_00",
-   "title": "BioShock Infinite: The Complete Edition",
+   "title": "BioShock Infinite: Legacy Edition",
    "platform": "PlayStation",
    "console": "PS4",
    "hours": 0.296,
    "sessions": 1,
    "firstPlayed": "2020-06-02",
    "lastPlayed": "2020-06-02",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202305/0904/0a6c2ee5f507848e56c9946dca30f0c12f0f20bdc47ea344.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0817/76f629613e3e667dea3d1111acae0e1aa3ff1a64810d3c91.png",
    "trophyLists": []
   },
   {
