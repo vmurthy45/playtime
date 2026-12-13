@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-13T05:35:21+00:00",
+ "syncedAt": "2026-12-13T23:43:07+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,15 +77,15 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 184.433,
+   "hours": 185.75,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-13",
-   "recentHours": 3.73,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 4.12,
    "devices": {
-    "mac": 63.633,
-    "linux": 120.8,
-    "deck": 120.783
+    "mac": 63.95,
+    "linux": 121.8,
+    "deck": 121.767
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
@@ -137,21 +137,21 @@
    "title": "Hollow Knight: Silksong",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 61.417,
+   "hours": 61.45,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2025-12-19",
-   "recentHours": 0.0,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 0.02,
    "devices": {
-    "linux": 61.417,
-    "deck": 61.417
+    "linux": 61.45,
+    "deck": 61.45
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/header.jpg",
+   "achievementsChecked": true,
    "achievements": {
     "earned": 22,
-    "total": 52
-   },
-   "achievementsChecked": true
+    "total": 56
+   }
   },
   {
    "id": "steam_367520",
@@ -226,7 +226,7 @@
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-07",
-   "recentHours": 27.42,
+   "recentHours": 24.95,
    "devices": {
     "linux": 27.417,
     "deck": 27.417
@@ -1223,6 +1223,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_632470",
+   "appid": 632470,
+   "title": "Disco Elysium",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 3.65,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 0.08,
+   "devices": {
+    "linux": 3.65,
+    "deck": 3.583
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 0,
+    "total": 45
+   }
+  },
+  {
    "id": "steam_8190",
    "appid": 8190,
    "title": "Just Cause 2",
@@ -1238,28 +1260,6 @@
    "achievements": {
     "earned": 3,
     "total": 50
-   },
-   "achievementsChecked": true
-  },
-  {
-   "id": "steam_632470",
-   "appid": 632470,
-   "title": "Disco Elysium",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 3.567,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2026-10-02",
-   "recentHours": 0.0,
-   "devices": {
-    "linux": 3.567,
-    "deck": 3.5
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
-   "achievements": {
-    "earned": 0,
-    "total": 45
    },
    "achievementsChecked": true
   },
@@ -1664,6 +1664,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_502500",
+   "appid": 502500,
+   "title": "ACE COMBAT\u21227: SKIES UNKNOWN",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 2.3,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 0.07,
+   "devices": {
+    "linux": 2.3,
+    "deck": 2.3
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/502500/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 8,
+    "total": 49
+   }
+  },
+  {
    "id": "steam_400",
    "appid": 400,
    "title": "Portal",
@@ -1679,28 +1701,6 @@
    "achievements": {
     "earned": 4,
     "total": 15
-   },
-   "achievementsChecked": true
-  },
-  {
-   "id": "steam_502500",
-   "appid": 502500,
-   "title": "ACE COMBAT\u21227: SKIES UNKNOWN",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 2.217,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2026-01-21",
-   "recentHours": 0.0,
-   "devices": {
-    "linux": 2.217,
-    "deck": 2.217
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/502500/header.jpg",
-   "achievements": {
-    "earned": 8,
-    "total": 49
    },
    "achievementsChecked": true
   },
@@ -1784,6 +1784,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_1336490",
+   "appid": 1336490,
+   "title": "Against the Storm",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 2.083,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 0.03,
+   "devices": {
+    "linux": 2.083,
+    "deck": 2.083
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1336490/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 0,
+    "total": 80
+   }
+  },
+  {
    "id": "steam_40930",
    "appid": 40930,
    "title": "The Misadventures of P.B. Winterbottom",
@@ -1820,28 +1842,6 @@
    "achievements": {
     "earned": 0,
     "total": 11
-   },
-   "achievementsChecked": true
-  },
-  {
-   "id": "steam_1336490",
-   "appid": 1336490,
-   "title": "Against the Storm",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 2.033,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2025-12-02",
-   "recentHours": 0.0,
-   "devices": {
-    "linux": 2.033,
-    "deck": 2.033
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1336490/header.jpg",
-   "achievements": {
-    "earned": 0,
-    "total": 80
    },
    "achievementsChecked": true
   },
