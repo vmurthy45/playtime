@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-12T12:17:10+00:00",
+ "syncedAt": "2026-12-13T05:35:21+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,13 +77,13 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 183.717,
+   "hours": 184.433,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-09",
-   "recentHours": 4.05,
+   "lastPlayed": "2026-12-13",
+   "recentHours": 3.73,
    "devices": {
-    "mac": 62.9,
+    "mac": 63.633,
     "linux": 120.8,
     "deck": 120.783
    },
@@ -1862,6 +1862,25 @@
     "earned": 0,
     "total": 12
    },
+   "achievementsChecked": true
+  },
+  {
+   "id": "steam_4429430",
+   "appid": 4429430,
+   "title": "Origins Trading Card Game",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 1.983,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-10-28",
+   "recentHours": 0.0,
+   "devices": {
+    "mac": 1.283,
+    "linux": 0.683,
+    "deck": 0.683
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/4429430/header.jpg",
    "achievementsChecked": true
   },
   {
