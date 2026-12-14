@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-13T23:43:07+00:00",
+ "syncedAt": "2026-12-14T17:13:53+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,15 +77,15 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 185.75,
+   "hours": 186.617,
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-14",
-   "recentHours": 4.12,
+   "recentHours": 4.97,
    "devices": {
     "mac": 63.95,
-    "linux": 121.8,
-    "deck": 121.767
+    "linux": 122.65,
+    "deck": 122.633
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
@@ -147,11 +147,11 @@
     "deck": 61.45
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 22,
     "total": 56
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_367520",
@@ -226,7 +226,7 @@
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-07",
-   "recentHours": 24.95,
+   "recentHours": 20.83,
    "devices": {
     "linux": 27.417,
     "deck": 27.417
@@ -1238,11 +1238,11 @@
     "deck": 3.583
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 0,
     "total": 45
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_8190",
@@ -1623,6 +1623,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_502500",
+   "appid": 502500,
+   "title": "ACE COMBAT\u21227: SKIES UNKNOWN",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 2.5,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-14",
+   "recentHours": 0.27,
+   "devices": {
+    "linux": 2.5,
+    "deck": 2.5
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/502500/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 8,
+    "total": 49
+   }
+  },
+  {
    "id": "steam_341800",
    "appid": 341800,
    "title": "Keep Talking and Nobody Explodes",
@@ -1662,28 +1684,6 @@
     "total": 20
    },
    "achievementsChecked": true
-  },
-  {
-   "id": "steam_502500",
-   "appid": 502500,
-   "title": "ACE COMBAT\u21227: SKIES UNKNOWN",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 2.3,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2026-12-14",
-   "recentHours": 0.07,
-   "devices": {
-    "linux": 2.3,
-    "deck": 2.3
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/502500/header.jpg",
-   "achievementsChecked": true,
-   "achievements": {
-    "earned": 8,
-    "total": 49
-   }
   },
   {
    "id": "steam_400",
@@ -1799,11 +1799,11 @@
     "deck": 2.083
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1336490/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 0,
     "total": 80
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_40930",
