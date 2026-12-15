@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-14T17:13:52+00:00",
+ "syncedAt": "2026-12-15T14:57:57+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 0
+  "lookedUp": 2
  },
  "games": [
   {
@@ -549,6 +549,26 @@
    }
   },
   {
+   "id": "psn_PPSA01316_00",
+   "titleId": "PPSA01316_00",
+   "title": "Gran Turismo\u00ae 7",
+   "platform": "PlayStation",
+   "console": "PS5",
+   "hours": 30.271,
+   "sessions": 38,
+   "firstPlayed": "2026-06-05",
+   "lastPlayed": "2026-12-15",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/yZ7dpmjtHr1olhutHT57IFRh.png",
+   "trophyLists": [
+    "NPWR20919_00"
+   ],
+   "trophies": {
+    "earned": 24,
+    "total": 54,
+    "platinum": false
+   }
+  },
+  {
    "id": "psn_PPSA21567_00",
    "titleId": "PPSA21567_00",
    "title": "ASTRO BOT",
@@ -566,26 +586,6 @@
     "earned": 44,
     "total": 63,
     "platinum": true
-   }
-  },
-  {
-   "id": "psn_PPSA01316_00",
-   "titleId": "PPSA01316_00",
-   "title": "Gran Turismo\u00ae 7",
-   "platform": "PlayStation",
-   "console": "PS5",
-   "hours": 30.087,
-   "sessions": 37,
-   "firstPlayed": "2026-06-05",
-   "lastPlayed": "2026-11-16",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/yZ7dpmjtHr1olhutHT57IFRh.png",
-   "trophyLists": [
-    "NPWR20919_00"
-   ],
-   "trophies": {
-    "earned": 24,
-    "total": 54,
-    "platinum": false
    }
   },
   {
@@ -634,10 +634,10 @@
    "title": "Grand Theft Auto VI",
    "platform": "PlayStation",
    "console": "PS5",
-   "hours": 28.641,
-   "sessions": 19,
+   "hours": 28.753,
+   "sessions": 20,
    "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-11-28",
+   "lastPlayed": "2026-12-15",
    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
    "trophyLists": [
     "NPWR21085_00"
