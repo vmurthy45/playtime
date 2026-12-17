@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-17T08:19:46+00:00",
+ "syncedAt": "2026-12-17T17:11:12+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -611,7 +611,7 @@
   {
    "id": "psn_PPSA08338_00",
    "titleId": "PPSA08338_00",
-   "title": "Marvel's Spider-Man 2",
+   "title": "Marvel\u2019s Spider-Man 2",
    "platform": "PlayStation",
    "console": "PS5",
    "hours": 29.203,
@@ -4390,7 +4390,7 @@
    "sessions": 3,
    "firstPlayed": "2017-09-25",
    "lastPlayed": "2018-03-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
    "trophyLists": []
   },
   {
