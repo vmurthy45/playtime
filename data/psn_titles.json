@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-17T17:11:12+00:00",
+ "syncedAt": "2026-12-17T23:32:51+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 0
+  "lookedUp": 1
  },
  "games": [
   {
@@ -78,7 +78,7 @@
    "sessions": 186,
    "firstPlayed": "2024-01-12",
    "lastPlayed": "2025-11-13",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
    "trophyLists": [
     "NPWR22022_00"
    ],
@@ -529,6 +529,26 @@
    }
   },
   {
+   "id": "psn_PPSA38500_00",
+   "titleId": "PPSA38500_00",
+   "title": "Grand Theft Auto VI",
+   "platform": "PlayStation",
+   "console": "PS5",
+   "hours": 32.388,
+   "sessions": 22,
+   "firstPlayed": "2026-11-19",
+   "lastPlayed": "2026-12-18",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+   "trophyLists": [
+    "NPWR21085_00"
+   ],
+   "trophies": {
+    "earned": 6,
+    "total": 55,
+    "platinum": false
+   }
+  },
+  {
    "id": "psn_PPSA17599_00",
    "titleId": "PPSA17599_00",
    "title": "Clair Obscur: Expedition 33",
@@ -589,29 +609,9 @@
    }
   },
   {
-   "id": "psn_PPSA38500_00",
-   "titleId": "PPSA38500_00",
-   "title": "Grand Theft Auto VI",
-   "platform": "PlayStation",
-   "console": "PS5",
-   "hours": 29.566,
-   "sessions": 21,
-   "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-12-16",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "trophyLists": [
-    "NPWR21085_00"
-   ],
-   "trophies": {
-    "earned": 5,
-    "total": 55,
-    "platinum": false
-   }
-  },
-  {
    "id": "psn_PPSA08338_00",
    "titleId": "PPSA08338_00",
-   "title": "Marvel\u2019s Spider-Man 2",
+   "title": "Marvel's Spider-Man 2",
    "platform": "PlayStation",
    "console": "PS5",
    "hours": 29.203,
@@ -4390,7 +4390,7 @@
    "sessions": 3,
    "firstPlayed": "2017-09-25",
    "lastPlayed": "2018-03-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
    "trophyLists": []
   },
   {
