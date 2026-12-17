@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-16T18:52:19+00:00",
+ "syncedAt": "2026-12-17T01:23:16+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -98,7 +98,7 @@
    "sessions": 162,
    "firstPlayed": "2015-07-08",
    "lastPlayed": "2024-01-21",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1706/a03b0fde2903545c6b1e1906841e5991b52a108f9eec2e0f.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0721/3396610d185c84a0c0f78a36579ca1666cca9542da4cb988.png",
    "trophyLists": [
     "NPWR07466_00"
    ],
