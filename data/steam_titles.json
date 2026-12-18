@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-18T14:55:54+00:00",
+ "syncedAt": "2026-12-18T21:03:25+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -80,7 +80,7 @@
    "hours": 189.733,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-17",
+   "lastPlayed": "2026-12-19",
    "recentHours": 7.62,
    "devices": {
     "mac": 63.95,
@@ -1445,7 +1445,7 @@
   {
    "id": "steam_8870",
    "appid": 8870,
-   "title": "BioShock Infinite: Legacy Edition",
+   "title": "BioShock Infinite",
    "platform": "Steam",
    "console": "Steam",
    "hours": 2.783,
@@ -2212,11 +2212,11 @@
     "deck": 1.317
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1637320/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 4,
     "total": 47
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_48000",
@@ -3304,7 +3304,7 @@
   {
    "id": "steam_7670",
    "appid": 7670,
-   "title": "BioShock",
+   "title": "BioShock (2007)",
    "platform": "Steam",
    "console": "Steam",
    "hours": 0.283,
@@ -4443,7 +4443,7 @@
   {
    "id": "steam_409710",
    "appid": 409710,
-   "title": "BioShock: Legacy Edition",
+   "title": "BioShock Remastered",
    "platform": "Steam",
    "console": "Steam",
    "hours": 0.0,
