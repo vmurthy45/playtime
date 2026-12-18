@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-18T08:01:31+00:00",
+ "syncedAt": "2026-12-18T14:55:54+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -81,7 +81,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-17",
-   "recentHours": 8.1,
+   "recentHours": 7.62,
    "devices": {
     "mac": 63.95,
     "linux": 125.767,
@@ -2195,6 +2195,28 @@
     "total": 72
    },
    "achievementsChecked": true
+  },
+  {
+   "id": "steam_1637320",
+   "appid": 1637320,
+   "title": "Dome Keeper",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 1.317,
+   "sessions": null,
+   "firstPlayed": "2026-12-19",
+   "lastPlayed": "2026-12-18",
+   "recentHours": 1.32,
+   "devices": {
+    "linux": 1.317,
+    "deck": 1.317
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1637320/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 4,
+    "total": 47
+   }
   },
   {
    "id": "steam_48000",
@@ -4599,20 +4621,6 @@
    "recentHours": 0.0,
    "devices": {},
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1486630/header.jpg"
-  },
-  {
-   "id": "steam_1637320",
-   "appid": 1637320,
-   "title": "Dome Keeper",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 0.0,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": null,
-   "recentHours": 0.0,
-   "devices": {},
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1637320/header.jpg"
   },
   {
    "id": "steam_1659040",
