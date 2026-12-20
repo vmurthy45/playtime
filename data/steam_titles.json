@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-20T20:32:23+00:00",
+ "syncedAt": "2026-12-20T21:54:28+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,15 +77,15 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 191.133,
+   "hours": 191.783,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-19",
-   "recentHours": 9.02,
+   "lastPlayed": "2026-12-21",
+   "recentHours": 9.67,
    "devices": {
     "mac": 63.95,
-    "linux": 127.167,
-    "deck": 127.15
+    "linux": 127.817,
+    "deck": 127.8
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
@@ -226,7 +226,7 @@
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-07",
-   "recentHours": 4.95,
+   "recentHours": 4.07,
    "devices": {
     "linux": 27.417,
     "deck": 27.417
@@ -1971,6 +1971,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_753640",
+   "appid": 753640,
+   "title": "Outer Wilds",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 1.617,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-21",
+   "recentHours": 0.37,
+   "devices": {
+    "linux": 1.617,
+    "deck": 1.617
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 0,
+    "total": 31
+   }
+  },
+  {
    "id": "steam_41500",
    "appid": 41500,
    "title": "Torchlight",
@@ -2278,28 +2300,6 @@
    "achievementsChecked": true
   },
   {
-   "id": "steam_753640",
-   "appid": 753640,
-   "title": "Outer Wilds",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 1.233,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2026-12-21",
-   "recentHours": 0.0,
-   "devices": {
-    "linux": 1.233,
-    "deck": 1.233
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
-   "achievements": {
-    "earned": 0,
-    "total": 31
-   },
-   "achievementsChecked": true
-  },
-  {
    "id": "steam_63700",
    "appid": 63700,
    "title": "BIT.TRIP BEAT",
@@ -2467,11 +2467,11 @@
     "deck": 0.317
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/200260/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 1,
     "total": 64
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_960090",
