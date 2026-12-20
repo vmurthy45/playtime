@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-20T01:48:43+00:00",
+ "syncedAt": "2026-12-20T07:55:19+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -226,7 +226,7 @@
    "sessions": null,
    "firstPlayed": "2026-11-30",
    "lastPlayed": "2026-12-07",
-   "recentHours": 9.02,
+   "recentHours": 8.67,
    "devices": {
     "linux": 27.417,
     "deck": 27.417
