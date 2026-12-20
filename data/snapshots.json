@@ -57226,5 +57226,12 @@
   "source": "steam",
   "delta": true,
   "hours": {}
+ },
+ {
+  "date": "2026-12-20",
+  "at": "2026-12-20T01:48:43+00:00",
+  "source": "steam",
+  "delta": true,
+  "hours": {}
  }
 ]
