@@ -1,7 +1,7 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-22T03:50:51+00:00",
+ "syncedAt": "2026-12-22T12:35:14+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
@@ -389,6 +389,26 @@
    }
   },
   {
+   "id": "psn_PPSA38500_00",
+   "titleId": "PPSA38500_00",
+   "title": "Grand Theft Auto VI",
+   "platform": "PlayStation",
+   "console": "PS5",
+   "hours": 40.35,
+   "sessions": 28,
+   "firstPlayed": "2026-11-19",
+   "lastPlayed": "2026-12-22",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+   "trophyLists": [
+    "NPWR21085_00"
+   ],
+   "trophies": {
+    "earned": 8,
+    "total": 55,
+    "platinum": false
+   }
+  },
+  {
    "id": "psn_CUSA00049_00",
    "titleId": "CUSA00049_00",
    "title": "Battlefield 4\u2122",
@@ -405,26 +425,6 @@
    "trophies": {
     "earned": 16,
     "total": 68,
-    "platinum": false
-   }
-  },
-  {
-   "id": "psn_PPSA38500_00",
-   "titleId": "PPSA38500_00",
-   "title": "Grand Theft Auto VI",
-   "platform": "PlayStation",
-   "console": "PS5",
-   "hours": 39.117,
-   "sessions": 27,
-   "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-12-22",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "trophyLists": [
-    "NPWR21085_00"
-   ],
-   "trophies": {
-    "earned": 8,
-    "total": 55,
     "platinum": false
    }
   },
