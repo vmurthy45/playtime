@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-21T20:11:09+00:00",
+ "syncedAt": "2026-12-22T03:50:51+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 0
+  "lookedUp": 1
  },
  "games": [
   {
@@ -409,6 +409,26 @@
    }
   },
   {
+   "id": "psn_PPSA38500_00",
+   "titleId": "PPSA38500_00",
+   "title": "Grand Theft Auto VI",
+   "platform": "PlayStation",
+   "console": "PS5",
+   "hours": 39.117,
+   "sessions": 27,
+   "firstPlayed": "2026-11-19",
+   "lastPlayed": "2026-12-22",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+   "trophyLists": [
+    "NPWR21085_00"
+   ],
+   "trophies": {
+    "earned": 8,
+    "total": 55,
+    "platinum": false
+   }
+  },
+  {
    "id": "psn_CUSA09663_00",
    "titleId": "CUSA09663_00",
    "title": "Ashes Cricket",
@@ -466,26 +486,6 @@
     "earned": 51,
     "total": 74,
     "platinum": true
-   }
-  },
-  {
-   "id": "psn_PPSA38500_00",
-   "titleId": "PPSA38500_00",
-   "title": "Grand Theft Auto VI",
-   "platform": "PlayStation",
-   "console": "PS5",
-   "hours": 37.617,
-   "sessions": 26,
-   "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-12-20",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "trophyLists": [
-    "NPWR21085_00"
-   ],
-   "trophies": {
-    "earned": 8,
-    "total": 55,
-    "platinum": false
    }
   },
   {
@@ -4390,7 +4390,7 @@
    "sessions": 3,
    "firstPlayed": "2017-09-25",
    "lastPlayed": "2018-03-09",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
    "trophyLists": []
   },
   {
