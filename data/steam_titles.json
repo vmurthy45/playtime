@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-23T12:11:10+00:00",
+ "syncedAt": "2026-12-23T19:54:11+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -147,11 +147,11 @@
     "deck": 61.5
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 22,
     "total": 56
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_367520",
@@ -505,11 +505,11 @@
     "deck": 11.317
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2742830/header.jpg",
-   "achievementsChecked": true,
    "achievements": {
     "earned": 11,
     "total": 62
-   }
+   },
+   "achievementsChecked": true
   },
   {
    "id": "steam_24240",
