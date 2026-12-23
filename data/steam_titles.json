@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-23T03:16:11+00:00",
+ "syncedAt": "2026-12-23T12:11:10+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,13 +77,13 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 194.017,
+   "hours": 194.55,
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-23",
-   "recentHours": 10.3,
+   "recentHours": 10.83,
    "devices": {
-    "mac": 65.467,
+    "mac": 65.983,
     "linux": 128.55,
     "deck": 128.533
    },
@@ -137,21 +137,21 @@
    "title": "Hollow Knight: Silksong",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 61.45,
+   "hours": 61.5,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-14",
-   "recentHours": 0.02,
+   "lastPlayed": "2026-12-23",
+   "recentHours": 0.07,
    "devices": {
-    "linux": 61.45,
-    "deck": 61.45
+    "linux": 61.5,
+    "deck": 61.5
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/header.jpg",
+   "achievementsChecked": true,
    "achievements": {
     "earned": 22,
     "total": 56
-   },
-   "achievementsChecked": true
+   }
   },
   {
    "id": "steam_367520",
@@ -490,6 +490,28 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_2742830",
+   "appid": 2742830,
+   "title": "Monster Train 2",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 11.317,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-23",
+   "recentHours": 1.03,
+   "devices": {
+    "linux": 11.317,
+    "deck": 11.317
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2742830/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 11,
+    "total": 62
+   }
+  },
+  {
    "id": "steam_24240",
    "appid": 24240,
    "title": "PAYDAY: The Heist",
@@ -567,28 +589,6 @@
    "achievements": {
     "earned": 20,
     "total": 143
-   },
-   "achievementsChecked": true
-  },
-  {
-   "id": "steam_2742830",
-   "appid": 2742830,
-   "title": "Monster Train 2",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 10.283,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2025-06-14",
-   "recentHours": 0.0,
-   "devices": {
-    "linux": 10.283,
-    "deck": 10.283
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2742830/header.jpg",
-   "achievements": {
-    "earned": 11,
-    "total": 59
    },
    "achievementsChecked": true
   },
