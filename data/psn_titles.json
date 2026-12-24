@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-23T19:54:11+00:00",
+ "syncedAt": "2026-12-24T00:11:19+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 0
+  "lookedUp": 1
  },
  "games": [
   {
@@ -394,10 +394,10 @@
    "title": "Grand Theft Auto VI",
    "platform": "PlayStation",
    "console": "PS5",
-   "hours": 40.35,
-   "sessions": 28,
+   "hours": 41.804,
+   "sessions": 29,
    "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-12-22",
+   "lastPlayed": "2026-12-24",
    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
    "trophyLists": [
     "NPWR21085_00"
