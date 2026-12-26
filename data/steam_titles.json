@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-25T23:52:57+00:00",
+ "syncedAt": "2026-12-26T08:31:43+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -77,13 +77,13 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 194.55,
+   "hours": 195.05,
    "sessions": null,
    "firstPlayed": null,
-   "lastPlayed": "2026-12-23",
-   "recentHours": 10.83,
+   "lastPlayed": "2026-12-26",
+   "recentHours": 11.33,
    "devices": {
-    "mac": 65.983,
+    "mac": 66.483,
     "linux": 128.55,
     "deck": 128.533
    },
