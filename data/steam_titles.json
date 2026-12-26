@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-26T08:31:43+00:00",
+ "syncedAt": "2026-12-26T16:50:06+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -49,6 +49,25 @@
    "achievementsChecked": true
   },
   {
+   "id": "steam_2868840",
+   "appid": 2868840,
+   "title": "Slay the Spire 2",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 195.8,
+   "sessions": null,
+   "firstPlayed": null,
+   "lastPlayed": "2026-12-26",
+   "recentHours": 12.08,
+   "devices": {
+    "mac": 67.233,
+    "linux": 128.55,
+    "deck": 128.533
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
+   "achievementsChecked": true
+  },
+  {
    "id": "steam_2379780",
    "appid": 2379780,
    "title": "Balatro",
@@ -69,25 +88,6 @@
     "earned": 31,
     "total": 31
    },
-   "achievementsChecked": true
-  },
-  {
-   "id": "steam_2868840",
-   "appid": 2868840,
-   "title": "Slay the Spire 2",
-   "platform": "Steam",
-   "console": "Steam",
-   "hours": 195.05,
-   "sessions": null,
-   "firstPlayed": null,
-   "lastPlayed": "2026-12-26",
-   "recentHours": 11.33,
-   "devices": {
-    "mac": 66.483,
-    "linux": 128.55,
-    "deck": 128.533
-   },
-   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
   },
   {
