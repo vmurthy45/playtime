@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-27T23:43:08+00:00",
+ "syncedAt": "2026-12-28T09:40:37+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -54,15 +54,15 @@
    "title": "Slay the Spire 2",
    "platform": "Steam",
    "console": "Steam",
-   "hours": 196.55,
+   "hours": 197.8,
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-28",
-   "recentHours": 10.8,
+   "recentHours": 11.17,
    "devices": {
-    "mac": 68.0,
-    "linux": 128.55,
-    "deck": 128.533
+    "mac": 68.033,
+    "linux": 129.75,
+    "deck": 129.733
    },
    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
    "achievementsChecked": true
@@ -1632,7 +1632,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-14",
-   "recentHours": 0.18,
+   "recentHours": 0.0,
    "devices": {
     "linux": 2.5,
     "deck": 2.5
@@ -3724,6 +3724,28 @@
     "total": 37
    },
    "achievementsChecked": true
+  },
+  {
+   "id": "steam_1054490",
+   "appid": 1054490,
+   "title": "Wingspan",
+   "platform": "Steam",
+   "console": "Steam",
+   "hours": 0.083,
+   "sessions": null,
+   "firstPlayed": "2026-12-28",
+   "lastPlayed": "2026-12-28",
+   "recentHours": 0.08,
+   "devices": {
+    "linux": 0.083,
+    "deck": 0.083
+   },
+   "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1054490/header.jpg",
+   "achievementsChecked": true,
+   "achievements": {
+    "earned": 0,
+    "total": 64
+   }
   },
   {
    "id": "steam_3830",
