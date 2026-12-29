@@ -1,7 +1,7 @@
 {
  "source": "steam",
  "steamId": "76561198022909290",
- "syncedAt": "2026-12-28T21:27:20+00:00",
+ "syncedAt": "2026-12-29T04:37:29+00:00",
  "games": [
   {
    "id": "steam_646570",
@@ -58,7 +58,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-28",
-   "recentHours": 11.17,
+   "recentHours": 10.22,
    "devices": {
     "mac": 68.033,
     "linux": 129.75,
@@ -1273,7 +1273,7 @@
    "sessions": null,
    "firstPlayed": null,
    "lastPlayed": "2026-12-15",
-   "recentHours": 0.1,
+   "recentHours": 0.0,
    "devices": {
     "linux": 3.283,
     "deck": 3.283
@@ -2811,7 +2811,7 @@
    "sessions": null,
    "firstPlayed": "2026-12-19",
    "lastPlayed": "2026-12-19",
-   "recentHours": 0.68,
+   "recentHours": 0,
    "devices": {
     "linux": 0.683,
     "deck": 0.683
@@ -2821,7 +2821,8 @@
     "earned": 2,
     "total": 30
    },
-   "achievementsChecked": true
+   "achievementsChecked": true,
+   "leftLibrary": "2026-12-29"
   },
   {
    "id": "steam_1465360",
@@ -3735,7 +3736,7 @@
    "sessions": null,
    "firstPlayed": "2026-12-28",
    "lastPlayed": "2026-12-28",
-   "recentHours": 0.08,
+   "recentHours": 0,
    "devices": {
     "linux": 0.083,
     "deck": 0.083
@@ -3745,7 +3746,8 @@
     "earned": 0,
     "total": 64
    },
-   "achievementsChecked": true
+   "achievementsChecked": true,
+   "leftLibrary": "2026-12-29"
   },
   {
    "id": "steam_3830",

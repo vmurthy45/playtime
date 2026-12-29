@@ -1,11 +1,11 @@
 {
  "source": "psn",
  "onlineId": "sgbatsrule",
- "syncedAt": "2026-12-28T21:27:19+00:00",
+ "syncedAt": "2026-12-29T04:37:29+00:00",
  "trophySummary": {
   "platinums": 63,
   "titles": 312,
-  "lookedUp": 0
+  "lookedUp": 1
  },
  "games": [
   {
@@ -309,6 +309,26 @@
    }
   },
   {
+   "id": "psn_PPSA38500_00",
+   "titleId": "PPSA38500_00",
+   "title": "Grand Theft Auto VI",
+   "platform": "PlayStation",
+   "console": "PS5",
+   "hours": 53.024,
+   "sessions": 37,
+   "firstPlayed": "2026-11-19",
+   "lastPlayed": "2026-12-29",
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+   "trophyLists": [
+    "NPWR21085_00"
+   ],
+   "trophies": {
+    "earned": 11,
+    "total": 55,
+    "platinum": false
+   }
+  },
+  {
    "id": "psn_PPSA01506_00",
    "titleId": "PPSA01506_00",
    "title": "IMMORTALS FENYX RISING",
@@ -345,26 +365,6 @@
    "trophies": {
     "earned": 13,
     "total": 58,
-    "platinum": false
-   }
-  },
-  {
-   "id": "psn_PPSA38500_00",
-   "titleId": "PPSA38500_00",
-   "title": "Grand Theft Auto VI",
-   "platform": "PlayStation",
-   "console": "PS5",
-   "hours": 47.823,
-   "sessions": 36,
-   "firstPlayed": "2026-11-19",
-   "lastPlayed": "2026-12-29",
-   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "trophyLists": [
-    "NPWR21085_00"
-   ],
-   "trophies": {
-    "earned": 9,
-    "total": 55,
     "platinum": false
    }
   },
