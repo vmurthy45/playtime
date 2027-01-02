@@ -64826,5 +64826,19 @@
   "source": "steam",
   "delta": true,
   "hours": {}
+ },
+ {
+  "date": "2027-01-02",
+  "at": "2027-01-02T03:19:33+00:00",
+  "source": "psn",
+  "delta": true,
+  "hours": {}
+ },
+ {
+  "date": "2027-01-02",
+  "at": "2027-01-02T03:19:33+00:00",
+  "source": "steam",
+  "delta": true,
+  "hours": {}
  }
 ]
